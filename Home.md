@@ -8,7 +8,8 @@
 * [ERD 설계](https://github.com/2025-order-management-platform/order-management-platform-backend/wiki/ERD-%EC%84%A4%EA%B3%84)
 * [API 명세서](https://github.com/2025-order-management-platform/order-management-platform-backend/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 * [테이블 명세서](https://github.com/2025-order-management-platform/order-management-platform-backend/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C)
-* 
+* [인프라 명세서](https://github.com/2025-order-management-platform/order-management-platform-backend/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EB%AA%85%EC%84%B8%EC%84%9C)
+
 ## 어려웠던 점과 해결 방안
 1. @Value 어노테이션의 injection Error
 
