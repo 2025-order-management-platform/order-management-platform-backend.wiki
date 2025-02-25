@@ -4,23 +4,10 @@
 
 이번 프로젝트는 음식 주문 관리 플랫폼을 개발하는 것으로, 고객이 온라인과 오프라인에서 음식을 주문하고, 음식점은 이를 관리하며 결제와 주문 내역을 처리하는 시스템을 구축합니다. 프로젝트의 주요 목표는 효율적인 주문 관리와 사용자 경험 개선을 위한 시스템을 개발하는 것입니다.
 
-## 구현 기능 정리 / 기술 도입 이유
+## 시스템 설계 문서 (System Design Document)
+* [ERD 설계](https://github.com/2025-order-management-platform/order-management-platform-backend/wiki/ERD-%EC%84%A4%EA%B3%84)
+* [API 명세서](https://github.com/2025-order-management-platform/order-management-platform-backend/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
-### - ERD 구조 설명
-![image](https://github.com/user-attachments/assets/0ed2e931-9f9f-4cab-9a08-3c18fb4e3fb5)
-
-- BaseEntity 활용: 모든 엔티티에서 BaseEntity를 상속받아 생성일, 수정일, 삭제일 등의 공통 필드를 관리할 수 있도록 했습니다.
-- 쿠폰 테이블: 쿠폰 테이블을 추가하여 고객이 주문 시 쿠폰을 사용하고 결제에 반영할 수 있게 구현했습니다.
-- 테이블 이름 앞에 p_ 접두사를 붙여 프로덕션 환경에서 사용되는 데이터 테이블임을 명확히 구분했습니다.
-
-### [ERD 설계](https://github.com/2025-order-management-platform/order-management-platform-backend/wiki/ERD-%EC%84%A4%EA%B3%84)
-
-
-### - API 설계 과정
-API 명세서 링크 
-- URI 설계 및 RESTful 설계: 리소스 기반의 RESTful API 설계를 통해 직관적인 URL을 사용하여 유저 시나리오에 맞게 설계했습니다.
-- 관리자 전용 엔드포인트: 관리자의 권한을 분리하여 별도 엔드포인트를 두어 보안을 강화했습니다.
-- PATCH 대신 DELETE 사용 이유: 주문 취소는 상태 변경이므로 PATCH를 사용해 리소스를 삭제하지 않고 상태만 수정하도록 했습니다.
 
 ## 어려웠던 점과 해결 방안
 1. @Value 어노테이션의 injection Error
